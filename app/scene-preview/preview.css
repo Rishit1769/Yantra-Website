@@ -1,0 +1,4 @@
+/* Development route only, so it stays out of the production stylesheet. */
+.scene-preview { height: 160vh; background: #0e0e0e; }
+.scene-preview > div { height: 100vh; position: sticky; top: 0; }
+.scene-preview .scene-poster { background-image: none; }
